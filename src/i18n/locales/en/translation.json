@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "hero": {
+    "title": "Taste the Tradition of Homemade Pickles",
+    "subtitle": "Authentic flavors made with love and traditional recipes passed down through generations.",
+    "cta": "Order Now"
+  },
+  "about": {
+    "title": "Our Heritage",
+    "description": "We bring you the finest homemade pickles, crafted with sun-dried ingredients and traditional spice blends. Our recipes are 100% natural, preservative-free, and full of authentic Indian taste.",
+    "quality": "Traditional Quality",
+    "natural": "100% Natural",
+    "homemade": "Homemade Love"
+  },
+  "products": {
+    "title": "Our Signature Pickles",
+    "add_to_cart": "Add to Cart",
+    "items": {
+      "mango": {
+        "name": "Avakaya (Mango) Pickle",
+        "desc": "The classic spicy and tangy mango pickle from Andhra."
+      },
+      "lemon": {
+        "name": "Lemon Pickle",
+        "desc": "Zesty and refreshing lemon pickle with a kick."
+      },
+      "gongura": {
+        "name": "Gongura Pickle",
+        "desc": "Rich and tangy sorrel leaves pickle, a South Indian delicacy."
+      },
+      "garlic": {
+        "name": "Garlic Pickle",
+        "desc": "Bold and aromatic garlic cloves in a spicy blend."
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "name": "Name",
+    "phone": "Phone Number",
+    "message": "Message",
+    "submit": "Send Message",
+    "success": "Thank you! We will get back to you soon."
+  },
+  "cart": {
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Order on WhatsApp"
+  }
+}
